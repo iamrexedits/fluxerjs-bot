@@ -1,0 +1,15 @@
+{
+  "name": "fluxer-bot",
+  "version": "1.0.0",
+  "description": "AIO Fluxer bot with dynamic command/event/handler loading",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@fluxerjs/core": "latest",
+    "dotenv": "^16.0.0",
+    "mongoose": "^9.3.1"
+  }
+}
